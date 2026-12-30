@@ -9,6 +9,7 @@ only the Tools page (`index.html`).
 | `tapscore/` | [ivogomes/tapscore](https://github.com/ivogomes/tapscore) (the web app at its root; the phone, Apple Watch and Wear OS apps in `app/`, `watch/` and `wear/`, which aren't published) | `/tools/tapscore/` |
 | `teleprompter/` | [ivogomes/teleprompter](https://github.com/ivogomes/teleprompter) | `/tools/teleprompter/` |
 | `tmx-editor/` | [ivogomes/tmx-editor](https://github.com/ivogomes/tmx-editor) | `/tools/tmx-editor/` |
+| `mais-valias/` | [ivogomes/mais-valias](https://github.com/ivogomes/mais-valias) | `/tools/mais-valias/` |
 
 **Deploying.** The site's deploy (`.github/workflows/deploy.yml`) checks each repo out into its
 folder before publishing. A push to a tool's repo starts that deploy through its
@@ -25,6 +26,7 @@ git clone https://github.com/ivogomes/fin tools/finance
 git clone https://github.com/ivogomes/tapscore tools/tapscore
 git clone https://github.com/ivogomes/teleprompter tools/teleprompter
 git clone https://github.com/ivogomes/tmx-editor tools/tmx-editor
+git clone https://github.com/ivogomes/mais-valias tools/mais-valias
 ```
 
 Each tool also runs on its own, from any address: its styles are copied into its `shared/` folder
