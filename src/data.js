@@ -98,10 +98,20 @@ const IVO_DATA = {
       tileImg: "assets/projects/dashlane-ds.webp",  // 1600x1000
       tileImgThumb: "assets/projects/dashlane-ds-thumb.webp",  // 600x375
       sections: [
-        { h: "Context", p: "I'm a huge fan of Design Systems and love building them. When I joined Dashlane, the Design System was in its early stages: 5 components, very low adoption from designers and engineers, and a slow development process that required each component to ship for all 4 platforms (Figma, Web, iOS, Android) before any release." },
-        { h: "Strategy", p: "Shortly after taking over, I set up a strategy to build the base components users would need for 80+% of all pages in the product, and changed how we delivered to our users. We started publishing early for designers in Figma as soon as components were ready — this boosted adoption and design consistency. The shift that made the difference was treating the Design System as a product with its own users: shipping early to designers, then letting engineering teams contribute, instead of building it in isolation." },
-        { h: "Result", p: "After just 9 months we had 100% of new designs in Figma using only DS components (with very few detachments). Since designers usually work a few sprints ahead of engineering, this created pull for the other platforms to catch up, or for teams to contribute components themselves. After 15 months we surpassed the original goal — 95%+ coverage for every page across all platforms." },
-        { h: "Today", p: "The focus now is making the Design System work for AI agents as well as humans. As designers and engineers increasingly build with AI, the system has to be something an agent can read and apply correctly, not just something a person can browse. That means making components, tokens, and usage guidelines explicit and machine-readable, and capturing UX architecture and patterns — bulk actions, filtering, navigation — as pre-built recipes that both people and agents can follow. Contributions still come from the teams that use the system, validated by the UX Architecture Working Group." }
+        { h: "Where it started", p: [
+          "I'm a huge fan of Design Systems and love building them. Dashlane's is the second multi-platform system I've built, after Cobalt at Talkdesk. When I joined, it was in its early stages: 5 components, very low adoption from designers and engineers, and a slow development process that required each component to ship on all 4 platforms (Figma, Web, iOS, Android) before it could be released.",
+          "That rule meant nothing reached designers until every platform had caught up, so the system couldn't keep pace with the product it was supposed to support."
+        ] },
+        { h: "Treating it as a product", p: [
+          "Shortly after taking over, I set up a strategy to build the base components needed for 80+% of all pages in the product, and changed how we delivered them. The shift that made the difference was treating the Design System as a product with its own users, instead of building it in isolation.",
+          "We started publishing components to designers in Figma as soon as they were ready, which boosted adoption and design consistency straight away. On the engineering side, the teams that use the system contribute the components they need, and the UX Architecture Working Group validates them so the whole stays coherent.",
+          "After just 9 months, 100% of new designs in Figma used only DS components, with very few detachments. Since designers usually work a few sprints ahead of engineering, this created pull for the other platforms to catch up, or for teams to contribute components themselves. After 15 months we passed the original goal: 95%+ coverage for every page across all platforms.",
+          "The system also did a lot of the work of bringing B2C and B2B under one design team. Aligning two audiences, two roadmaps and four platforms around a single product experience happened mostly through the Design System and the UX Architecture Working Group, rather than by mandate."
+        ] },
+        { h: "Built for agents too", p: [
+          "The focus now is making the Design System work for AI agents as well as humans. As designers and engineers increasingly build with AI, the system has to be something an agent can read and apply correctly, not just something a person can browse.",
+          "That means making components, tokens and usage guidelines explicit and machine-readable, and capturing UX architecture and patterns (bulk actions, filtering, navigation) as pre-built recipes that both people and agents can follow."
+        ] }
       ],
       shots: [
         { label: "Component library", note: "Figma · core set", img: "assets/projects/dashlane-ds.webp", imgThumb: "assets/projects/dashlane-ds-thumb.webp" },
@@ -124,9 +134,18 @@ const IVO_DATA = {
       tileImg: "assets/projects/dashlane-efficiency.svg",  // abstract, 1600x1000
       tileImgThumb: "assets/projects/dashlane-efficiency.svg",
       sections: [
-        { h: "Context", p: "Designers were spending too much time reinventing UI and not enough time solving problems. Without shared components or a common craft baseline, every feature started from scratch — inconsistency crept in and velocity suffered." },
-        { h: "Approach", p: "I focused on three levers: raising the technical floor through targeted Figma coaching, deploying a Design System that made consistent, production-ready UI the path of least resistance, and creating recurring spaces — Round Tables and pair-design sessions — where the team could teach each other and stay aligned." },
-        { h: "What I did", p: "Ran hands-on Figma workshops to close skill gaps across the team. Led the Design System rollout: component architecture, documentation, and adoption strategy. Established Round Tables as a weekly ritual for sharing patterns, critiquing work, and surfacing knowledge that would otherwise stay siloed. The result: designers moved faster, output was more consistent, and new features required far less rework." }
+        { h: "The problem", p: [
+          "Designers were spending too much time reinventing UI and not enough time solving problems. Without shared components or a common craft baseline, every feature started from scratch. Inconsistency crept in, velocity suffered, and designers mostly worked in silos inside their own teams."
+        ] },
+        { h: "Three levers", p: [
+          "I focused on three things: raising the technical floor, making consistent UI the path of least resistance, and creating spaces where the team could teach each other.",
+          "The first was hands-on Figma coaching. I ran workshops to close skill gaps across the team, so everyone could work with the same tools at the same level.",
+          "The second was the Design System. I led the rollout, from component architecture to documentation and adoption strategy, so that production-ready UI was the easiest thing to reach for.",
+          "The third was rituals. Round Tables became a weekly space for sharing patterns, critiquing work and surfacing knowledge that would otherwise stay siloed. Alongside them we set up regular critiques, design studio hours and pair-design sessions across the triads, plus horizontal initiatives on accessibility, localisation and automation that every designer could contribute to."
+        ] },
+        { h: "What changed", p: [
+          "Designers moved faster, output became more consistent, and new features needed far less rework. Just as importantly, the team went from individual designers in silos to one shared practice, where people know what the others are working on and help each other improve."
+        ] }
       ]
     },
     {
@@ -144,15 +163,20 @@ const IVO_DATA = {
       tileImg: "assets/projects/dashlane-ai.svg",  // abstract, 1600x1000
       tileImgThumb: "assets/projects/dashlane-ai.svg",
       sections: [
-        { h: "Context", p: "I'm leading the AI transformation across Dashlane's Product & Design organization. We're past the experimenting stage: this is how the team works every day. The goal was never to add AI for its own sake, but to change how we work where it makes a real difference." },
-        { h: "How we got here", p: "We didn't bet on a single tool or workflow up front. Designers tried several setups on real work, we compared what held up in practice, and what stuck became the way the team designs, tests and ships." },
-        { h: "Discovery", p: "AI supports the planning of research and, above all, the aggregation and digestion of results. It turns a pile of notes, transcripts and feedback into something we can act on, in a fraction of the time it used to take." },
-        { h: "Designing in code", p: "Designers work directly in code. AI clones the product repository into a local copy, with branches, that designers can change freely. The prototype is built on the real product and the real Design System components, so what we test is close to what we ship. The Design System itself has been adapted to be used by AI agents alongside humans." },
-        { h: "Figma for the craft", p: "We kept Figma, on purpose. It's where we fine-tune: visual details, alignment and consistency. Comparing what the code produced with what we intended tells us how to improve our prompts, and it raises the quality of the final result. It also keeps designers hands-on with the craft at every stage of the design process, instead of only reviewing what AI generates." },
-        { h: "Testing with users", p: "Prototypes built this way are much faster to put in front of users. We test with both real and synthetic users, but we still prefer the real ones." },
-        { h: "Where humans stay in the loop", p: "AI speeds up synthesis and prototyping, but judgment stays with people. We validate with real users, designers review and refine what AI produces before it becomes code, and every change keeps a design owner." },
-        { h: "Shipping faster", p: "We now build new features and improve the UX, including paying down UX debt, extremely fast. Improvements that had been sitting in the drawer since 2023 ship in a matter of weeks, especially the ones that only involve the front-end." },
-        { h: "Skills for everyone", p: "I also led the creation and distribution of AI skills across the whole product area, not just design. We built a shared repository of skills for product, research, design, marketing and CX, and a collaboration system so anyone can create new skills and share them with the rest of the team." }
+        { h: "Context", p: [
+          "I'm leading the AI transformation across Dashlane's Product & Design organization. We're past the experimenting stage: this is how the team works every day. The goal was never to add AI for its own sake, but to change how we work where it makes a real difference.",
+          "We didn't bet on a single tool or workflow up front. Designers tried several setups on real work, we compared what held up in practice, and what stuck became the way the team designs, tests and ships."
+        ] },
+        { h: "How we work now", p: [
+          "It starts with discovery. AI helps us plan research and, above all, aggregate and digest the results, turning a pile of notes, transcripts and feedback into something we can act on in a fraction of the time it used to take.",
+          "From there, designers work directly in code. AI clones the product repository into a local copy, with branches, that designers can change freely. Prototypes are built on the real product and the real Design System components, so what we test is close to what we ship. The Design System itself has been adapted to be used by AI agents alongside humans.",
+          "We kept Figma, on purpose. It's where we fine-tune visual details, alignment and consistency. Comparing what the code produced with what we intended shows us how to improve our prompts and raises the quality of the final result. Just as importantly, it keeps designers hands-on with the craft at every stage of the design process, instead of only reviewing what AI generates.",
+          "Because prototypes are this close to the product, they're much faster to put in front of users. We test with both real and synthetic users, but we still prefer the real ones. Throughout, judgment stays with people: designers review and refine what AI produces before it becomes code, and every change keeps a design owner."
+        ] },
+        { h: "What changed", p: [
+          "We now build new features and improve the UX, including paying down UX debt, extremely fast. Improvements that had been sitting in the drawer since 2023 ship in a matter of weeks, especially the ones that only involve the front-end.",
+          "The change goes beyond design. I also led the creation and distribution of AI skills across the whole product area: a shared repository of skills for product, research, design, marketing and CX, with a collaboration system so anyone can create new skills and share them with the rest of the team."
+        ] }
       ]
     },
     {
@@ -170,12 +194,19 @@ const IVO_DATA = {
       tileImg: "assets/projects/talkdesk-ax.webp",  // 1600x1000
       tileImgThumb: "assets/projects/talkdesk-ax-thumb.webp",  // 600x375
       sections: [
-        { h: "Context", p: "I was the lead product designer for the new agent experience at Talkdesk — specifically for the voice channel. This is the web/desktop app contact-center agents use every day to make and receive calls, manage contacts, listen to voicemails, and check their activity." },
-        { h: "The product", p: "A responsive web app that runs in a browser or as a desktop app. Agents usually juggle many tools at once, so they prefer running it in a tiny desktop window — which meant every pixel had to earn its place." },
-        { h: "Research", p: "Lots of user research — agent shadowing and customer discovery as we visited contact centers around the world to observe and get feedback. We also ran design sprints that helped shape the product." },
-        { h: "Framework thinking", p: "The experience was designed as a framework that could be extended by internal features or third-party add-ons — so the agent experience can differ for inbound vs. outbound, sales vs. tech support, and different customers could build their own custom cards." },
-        { h: "Digital channels", p: "On top of voice, we then added digital channels to the agent experience — SMS, live chat, FB Messenger, WhatsApp — taking advantage of the framework architecture we'd built from day one." },
-        { h: "Prototyping in code", p: "I like to put my hands in the code sometimes. It helps me convey the experience I want — like the <a href='https://codepen.io/ivogomes/pen/vMLvVW' target='_blank' rel='noopener noreferrer'>ringing-avatar animation</a> I prototyped on CodePen." }
+        { h: "The product", p: [
+          "I was the lead product designer for the new agent experience at Talkdesk, starting with the voice channel. This is the web/desktop app contact-center agents use every day to make and receive calls, manage contacts, listen to voicemails and check their activity. The focus was always the productivity and well-being of the agents using it, often for an entire shift.",
+          "It's a responsive web app that runs in a browser or as a desktop app. Agents usually juggle many tools at once, so they prefer running it in a tiny desktop window, which meant every pixel had to earn its place.",
+          "I stayed close to this product as my role grew, from Senior Product Designer to leading the UX/UI architecture of Talkdesk Workspace across the whole Agent cluster."
+        ] },
+        { h: "Research", p: [
+          "We did a lot of user research: agent shadowing and customer discovery, visiting contact centers around the world to observe how agents really work and to get their feedback. Design sprints helped turn what we learned into the shape of the product."
+        ] },
+        { h: "Designed as a framework", p: [
+          "The experience was designed as a framework that could be extended by internal features or third-party add-ons. That way the agent experience could differ for inbound vs. outbound, or sales vs. tech support, and customers could build their own custom cards.",
+          "That decision paid off when we added digital channels on top of voice: SMS, live chat, FB Messenger and WhatsApp all came in through the same framework architecture we'd built from day one.",
+          "I also like to put my hands in the code sometimes. It helps me convey the experience I want, like the <a href='https://codepen.io/ivogomes/pen/vMLvVW' target='_blank' rel='noopener noreferrer'>ringing-avatar animation</a> I prototyped on CodePen."
+        ] }
       ],
       shots: [
         { label: "Call in progress", note: "voice channel", img: "assets/projects/talkdesk-ax.webp", imgThumb: "assets/projects/talkdesk-ax-thumb.webp" },
@@ -198,10 +229,17 @@ const IVO_DATA = {
       tileImg: "assets/projects/talkdesk-ds-app.webp",  // 1600x1000
       tileImgThumb: "assets/projects/talkdesk-ds-app-thumb.webp",  // 600x375
       sections: [
-        { h: "Context", p: "I helped build <a href='https://designsystem.talkdesk.com' target='_blank' rel='noopener noreferrer'>Talkdesk's Design System</a> from scratch. In the early days I also helped on the front-end (HTML/CSS) of components to include accessibility features and make sure the experience matched what we had imagined in the design style guide. That was in parallel with the Sketch (later Figma) component library." },
-        { h: "Adoption", p: "Cobalt became the foundation for the entire product's UI/UX revamp. Talkdesk started as a hackathon project, and years of ad-hoc development had left the product fragmented — inconsistent components, mismatched styles, no shared language between design and engineering. The design system gave us that common ground: new features were built on top of it from day one, and legacy screens were gradually migrated across." },
-        { h: "Handoff", p: "By the time I left the company, there was a dedicated team of developers and designers working on the design system — but about 80% of the Figma components were still using my original assets." },
-        { h: "More", p: "I wrote a <a href='https://medium.com/talkdesk-design/building-our-design-system-533b29102cd2' target='_blank' rel='noopener noreferrer'>blog post</a> about how we built it in 2020 — it covers the decisions, the gotchas, and the team shape." }
+        { h: "Starting from scratch", p: [
+          "I helped build <a href='https://designsystem.talkdesk.com' target='_blank' rel='noopener noreferrer'>Talkdesk's Design System</a> from scratch. Talkdesk started as a hackathon project, and years of ad-hoc development had left the product fragmented: inconsistent components, mismatched styles and no shared language between design and engineering. The goal was to let designers spend their time on experiences instead of pushing pixels.",
+          "In the early days I also worked on the front-end (HTML/CSS) of the components, to build accessibility in from the start and make sure the result matched what we had imagined in the design style guide. That ran in parallel with the Sketch (later Figma) component library."
+        ] },
+        { h: "Adoption", p: [
+          "Cobalt became the foundation for the entire product's UI/UX revamp. New features were built on top of it from day one, and legacy screens were gradually migrated across. As Talkdesk grew to six business units, the Design System and styleguide became the single source of truth for all of them."
+        ] },
+        { h: "Handing it over", p: [
+          "By the time I left the company, there was a dedicated team of developers and designers working on the design system, but about 80% of the Figma components were still using my original assets.",
+          "I wrote a <a href='https://medium.com/talkdesk-design/building-our-design-system-533b29102cd2' target='_blank' rel='noopener noreferrer'>blog post</a> about how we built it in 2020. It covers the decisions, the gotchas and the team shape."
+        ] }
       ],
       shots: [
         { label: "Desktop app", note: "small-window UI", img: "assets/projects/talkdesk-ds-app.webp", imgThumb: "assets/projects/talkdesk-ds-app-thumb.webp" },
@@ -225,9 +263,17 @@ const IVO_DATA = {
       tileImg: "assets/projects/talkdesk-hg.webp",  // 1600x1000
       tileImgThumb: "assets/projects/talkdesk-hg-thumb.webp",  // 600x375
       sections: [
-        { h: "Context", p: "In 2017, Talkdesk had a handful of designers and serious product ambitions. By 2022 it was a decacorn with six business units and nearly 70 designers spread across Lisbon 🇵🇹, San Francisco 🇺🇸, Yerevan 🇦🇲, and Wuhan 🇨🇳 (and a few remote in Brazil 🇧🇷). I was part of the leadership team that made that growth possible — and responsible for making sure design didn't fall apart in the process." },
-        { h: "My role", p: "I became Director of Product Design for the CCaaS business unit, managing up to 11 designers across three locations: Lisbon, San Francisco, and Wuhan. The timezone spread alone — up to 8 hours between offices — made everyday coordination genuinely hard. Getting alignment on direction, keeping a feedback loop alive, and making designers feel part of one team rather than three separate ones was a constant challenge." },
-        { h: "Making 70 designers feel like one", p: "The bigger organisational challenge was coherence at scale. With designers embedded in different scrum teams across six business units, it was easy for the product to fragment. We invested heavily in shared infrastructure: a Design System and Talkdesk styleguide that became the single source of truth across all units, cross-team design critiques, weekly knowledge-sharing sessions, and pair-design rituals that kept patterns and decisions from staying siloed. The goal was for any designer, anywhere, to be able to pick up another team's work and feel at home." }
+        { h: "Context", p: [
+          "In 2017, Talkdesk had a handful of designers and serious product ambitions. By 2022 it was a decacorn with six business units and nearly 70 designers spread across Lisbon 🇵🇹, San Francisco 🇺🇸, Yerevan 🇦🇲 and Wuhan 🇨🇳 (and a few remote in Brazil 🇧🇷). I was part of the leadership team that made that growth possible, and responsible for making sure design didn't fall apart in the process."
+        ] },
+        { h: "Growing with the company", p: [
+          "I joined as a Senior Product Designer and grew with the company: Lead Product Designer in 2020, managing the CCaaS product design team; Associate Director in 2021; and Director of Product Design for the CCaaS business unit in 2022. That team designed the experience of contact-center agents, supervisors and administrators, and I partnered with Product and Engineering directors to align design with the CCaaS strategy.",
+          "At its largest I managed 11 designers across Lisbon, San Francisco and Wuhan, fully remote. The timezone spread alone, up to 8 hours between offices, made everyday coordination genuinely hard. Getting alignment on direction, keeping a feedback loop alive, and making designers feel part of one team rather than three separate ones was a constant challenge."
+        ] },
+        { h: "Making 70 designers feel like one", p: [
+          "The bigger organisational challenge was coherence at scale. With designers embedded in different scrum teams across six business units, it was easy for the product to fragment.",
+          "We invested heavily in shared infrastructure: a Design System and Talkdesk styleguide that became the single source of truth across all units, cross-team design critiques, weekly knowledge-sharing sessions, and pair-design rituals that kept patterns and decisions from staying siloed. Behind that was a lot of work on design ops and design standards, so the team's capabilities could scale with the hiring. The goal was for any designer, anywhere, to be able to pick up another team's work and feel at home."
+        ] }
       ]
     },
     {
@@ -245,15 +291,17 @@ const IVO_DATA = {
       tileImg: "",
       tileImgThumb: "",
       sections: [
-        { h: "Why", p: "Current newsroom tools are hard to use and inefficient. Journalists have to wrestle complicated content-management systems when they should be focused on creating great content." },
-        { h: "What", p: "Graf.ly provided a simple workflow and an immersive writing experience. It was a Content API that could publish content anywhere — web, mobile, print — and I was responsible for the entire product: specs, features, UX, design, and most of the HTML/CSS." },
-        { h: "CEO hat", p: "I also played the CEO role — pitching to investors and leading the team." },
-        { h: "How it ended", p: "We didn't move forward because of a conflict of interests between our first customer (Público) and our main investor (Sonae). Still, we won Road2WebSummit and the Lisbon Challenge, and participated in Web Summit as an Alpha start-up." }
-      ],
-      shots: [
-        { label: "Writing view", note: "distraction-free editor" },
-        { label: "CMS", note: "newsroom workflow" },
-        { label: "Publishing", note: "web · mobile · print" }
+        { h: "Why", p: [
+          "Newsroom tools are hard to use and inefficient. Journalists have to wrestle complicated content-management systems when they should be focused on creating great content.",
+          "At Bright Pixel, a Lisbon-based innovation studio, I led a team of 5 on media projects with Público and the Google Digital News Initiative, building content creation tools alongside journalists and editors. Graf.ly was the project we spun out of that work."
+        ] },
+        { h: "What we built", p: [
+          "Graf.ly provided a simple workflow and an immersive writing experience. Under the hood it was a Content API that could publish anywhere: web, mobile and print.",
+          "I was responsible for the entire product: specs, features, UX, design and most of the HTML/CSS. And I also played the CEO role, leading the team and pitching to investors and clients."
+        ] },
+        { h: "How it ended", p: [
+          "We won Road2WebSummit, were incubated at the Lisbon Challenge, and exhibited at Web Summit as an Alpha start-up. In the end we didn't move forward because of a conflict of interests between our first customer (Público) and our main investor (Sonae)."
+        ] }
       ]
     },
     {
@@ -271,15 +319,14 @@ const IVO_DATA = {
       tileImg: "",
       tileImgThumb: "",
       sections: [
-        { h: "Scope", p: "<a href='https://www.sapo.pt'>SAPO.PT</a> — what we used to call the Portuguese Yahoo! At the time, the most visited webpage in Portugal. I was responsible for the usability, accessibility and overall user experience of the homepage from 2009 to 2015." },
-        { h: "What I did", p: "Specifications, sketches, wireframes, user testing, eye-tracking, card sorting, interviews, questionnaires, and other usability methodologies. Also some HTML/CSS." },
-        { h: "Sub-products", p: "Beyond the homepage I worked across most SAPO sub-products: SAPO Desporto (sports), SAPO Jornais (news aggregator — still one of the most visited sites in Portugal), SAPO Biz (e-commerce backoffice), and SAPO Mag / SAPO Lifestyle (magazine-style content aimed at younger audiences)." },
-        { h: "MEO & IPTV", p: "As part of Portugal Telecom, we also worked on MEO products: MEO Interativo (the IPTV apps marketplace — one of the first TV UI projects I worked on, before SmartTVs were a thing), MEO Kanal (a platform for MEO clients to create and broadcast their own TV channel), and MEO Music (a Spotify alternative for Portugal before Spotify launched here)." }
-      ],
-      shots: [
-        { label: "Homepage", note: "desktop layout" },
-        { label: "Modules", note: "content blocks" },
-        { label: "Mobile", note: "phone · tablet" }
+        { h: "Scope", p: [
+          "<a href='https://www.sapo.pt'>SAPO.PT</a> was what we used to call the Portuguese Yahoo! At the time, it was the most visited webpage in Portugal. I was responsible for the usability, accessibility and overall user experience of the homepage from 2009 to 2015, first as a UX Designer and then as Head of UX & QA, leading the team I built there.",
+          "The work covered the whole toolkit: specifications, sketches, wireframes, user testing, eye-tracking, card sorting, interviews, questionnaires, heuristic reviews and accessibility validation, plus some HTML/CSS."
+        ] },
+        { h: "Beyond the homepage", p: [
+          "I worked across most SAPO sub-products: SAPO Desporto (sports), SAPO Jornais (a news aggregator that is still one of the most visited sites in Portugal), SAPO Biz (an e-commerce backoffice), and SAPO Mag / SAPO Lifestyle (magazine-style content aimed at younger audiences).",
+          "As part of Portugal Telecom, we also worked on MEO products: MEO Interativo (the IPTV apps marketplace, and one of the first TV UI projects I worked on, before SmartTVs were a thing), MEO Kanal (a platform for MEO clients to create and broadcast their own TV channel), and MEO Music (a Spotify alternative for Portugal before Spotify launched here)."
+        ] }
       ]
     },
     {
@@ -297,14 +344,13 @@ const IVO_DATA = {
       tileImg: "",
       tileImgThumb: "",
       sections: [
-        { h: "MEO.PT", p: "From 2012 to 2015 I was responsible for the overall user experience of <a href='https://www.meo.pt'>MEO's website</a> — the main 3P (TV, Internet, Voice/Mobile) player in Portugal." },
-        { h: "MEO Empresas", p: "After that, the enterprise website (<a href='https://www.meo.pt/empresas'>MEO Empresas</a>) was revamped using the same specifications and wireframes — with adaptations — from what we had designed for MEO." },
-        { h: "What I did", p: "Specifications for the new MEO and MEO Empresas websites, sketches, wireframes, user testing, and card sorting." }
-      ],
-      shots: [
-        { label: "MEO.PT", note: "consumer site" },
-        { label: "MEO Empresas", note: "enterprise variant" },
-        { label: "Plans", note: "3P configurator" }
+        { h: "The project", p: [
+          "From 2012 to 2015 I was responsible for the overall user experience of <a href='https://www.meo.pt'>MEO's website</a>. MEO was the main 3P (TV, Internet, Voice/Mobile) player in Portugal, so the site had to explain and sell a wide range of products and plans to a very broad audience.",
+          "When it was time to revamp the enterprise website, <a href='https://www.meo.pt/empresas'>MEO Empresas</a>, we reused the same specifications and wireframes we had designed for MEO, with adaptations for business customers."
+        ] },
+        { h: "What I did", p: [
+          "Specifications for both websites, sketches, wireframes, user testing and card sorting. It was also part of a bigger effort to bring UX practice into the wider Portugal Telecom group, from B2C to enterprise."
+        ] }
       ]
     },
     {
@@ -322,15 +368,13 @@ const IVO_DATA = {
       tileImg: "",
       tileImgThumb: "",
       sections: [
-        { h: "Goal", p: "Deliver an easy way for clients to do simple tasks or changes on their products and subscriptions without having to call support." },
-        { h: "Process", p: "We used personas and ran multiple usability tests with users throughout the process before the final version." },
-        { h: "Challenge", p: "One of the biggest challenges was dealing with old and legacy services and merging them together in a single, consistent website where users could do the most common tasks." },
-        { h: "What I did", p: "Specifications, sketches, wireframes, user testing, and card sorting." }
-      ],
-      shots: [
-        { label: "Account", note: "overview · billing" },
-        { label: "Bill & plan", note: "manage · change" },
-        { label: "Support flow", note: "guided self-service" }
+        { h: "Goal", p: [
+          "Give MEO customers an easy way to do simple tasks or change their products and subscriptions without having to call support."
+        ] },
+        { h: "Process", p: [
+          "One of the biggest challenges was dealing with old and legacy services, and merging them into a single, consistent website where users could do the most common tasks.",
+          "We used personas and ran multiple usability tests with users throughout the process before the final version. My part was the specifications, sketches, wireframes, user testing and card sorting."
+        ] }
       ]
     },
     {
@@ -348,14 +392,13 @@ const IVO_DATA = {
       tileImg: "",
       tileImgThumb: "",
       sections: [
-        { h: "Why", p: "The <a href='https://ux.sapo.pt'>SAPO UX website</a> was created to help designers and developers build more usable and accessible websites and applications." },
-        { h: "Scope", p: "These guidelines were used internally at SAPO since 2009 (when I wrote the first draft) and we shared them publicly to try to make the (Portuguese) web a better one — free advice on usability, accessibility and SEO." },
-        { h: "Impact", p: "I later found out they are being used as a source for the <a href='https://ama.gov.pt'>Portuguese Government Administrative Modernization Agency's</a> usability guidelines for all public-administration websites. So, the plan is still working." },
-        { h: "What I did", p: "Content, specifications, wireframes, UI design, HTML/CSS, and WordPress integration." }
-      ],
-      shots: [
-        { label: "Homepage", note: "ux.sapo.pt" },
-        { label: "Guideline article", note: "usability · a11y" }
+        { h: "Why", p: [
+          "The <a href='https://ux.sapo.pt'>SAPO UX website</a> was created to help designers and developers build more usable and accessible websites and applications. I wrote the first draft in 2009, and the guidelines were used internally at SAPO from then on.",
+          "We decided to share them publicly to try to make the (Portuguese) web a better one: free advice on usability, accessibility and SEO. I did the content, specifications, wireframes, UI design, HTML/CSS and WordPress integration."
+        ] },
+        { h: "Impact", p: [
+          "I later found out they are being used as a source for the <a href='https://ama.gov.pt'>Portuguese Government Administrative Modernization Agency's</a> usability guidelines for all public-administration websites. So, the plan is still working."
+        ] }
       ]
     },
     {
@@ -363,7 +406,7 @@ const IVO_DATA = {
       workId: "earlier",
       company: "Personal",
       title: "MyTVShows",
-      year: "2007 — 2014",
+      year: "2007 — 2016",
       role: "Founder / Everything",
       tag: "Pet project · Full-stack",
       blurb: "A place to track the TV shows you were watching, years before Trakt.tv. Built the whole thing solo: UI, UX, PHP, HTML/CSS, JS.",
@@ -373,13 +416,20 @@ const IVO_DATA = {
       tileImg: "",
       tileImgThumb: "",
       sections: [
-        { h: "What", p: "One of my pet projects for years. MyTVShows was a place where you could keep track of the TV shows you were watching. I started it as a way to practice PHP and it grew quickly into one of the most useful websites for people who watched multiple TV shows." },
-        { h: "Solo build", p: "I developed the entire website by myself: UI, UX, PHP, HTML/CSS, JavaScript. Today, most media centers already tell you which episodes you've watched — but when I started it, there was no alternative." },
-        { h: "The end", p: "Fun while it lasted, but I had to shut it down due to lack of time and a scalability problem — too many users for a service that wasn't designed for that kind of traffic. I wrote a <a href='https://ivogomes.medium.com/mytvshows-is-dead-long-live-mytvshows-18907bbc4a47' target='_blank' rel='noopener noreferrer'>blog post</a> about the whole thing." }
-      ],
-      shots: [
-        { label: "Tracker", note: "episodes · watch state" },
-        { label: "Show page", note: "cast · seasons · stats" }
+        { h: "What", p: [
+          "In 2007 I was following House, Lost, Heroes, Prison Break, Grey's Anatomy and a few more at the same time, and keeping track of which episodes I'd watched was a pain. The only alternative I found was a spreadsheet, so I built my own tool. I knew HTML and CSS, but very little back-end beyond WordPress templates, so it was also my way to learn PHP and MySQL, with Google as my tutor.",
+          "The first version, simply called TV Shows, had to be installed locally and looked a lot like iTunes. Friends wanted it too, but less technical people couldn't install it, so in January 2008 I relaunched it as MyTVShows, a web app anyone could sign up for. It imported show data automatically, and 37 people signed up in the first few days, before I had even announced it.",
+          "I developed the whole thing by myself: UI, UX, PHP, HTML/CSS and JavaScript. New features shipped almost every week, many of them requested by users: adding whole seasons at once, checking for new episodes, archiving old shows, and an iPhone/iPod Touch version in 2008. Volunteers translated it into Portuguese, Spanish, French, Czech, Slovenian and Bulgarian. Today most media centers tell you which episodes you've watched, but back then there was no alternative."
+        ] },
+        { h: "Growing pains", p: [
+          "Success was also the problem. The database I had taught myself to build didn't cope well with the load. In August 2010, while I was on holiday, a well-known Spanish blog wrote about MyTVShows, signups exploded, and the site became slow and crashed often. Even a maxed-out server only held for a few days.",
+          "I tried to rebuild it three times. The first two were with friends, on evenings and weekends: I did the UX and front-end, they did the back-end. Both attempts stalled when life got in the way, which taught me that a side project with an unpaid team rarely gets finished.",
+          "For the third attempt I ran a crowdfunding campaign on IndieGoGo, raised €1,813, and hired a development firm with detailed specs and ready-made HTML pages. The simple pages came back fine, but the complex ones didn't match the specs, the show import created duplicates of every show, and the money ran out before it was done. We launched a beta, and then the firm stopped answering."
+        ] },
+        { h: "The end", p: [
+          "After three failed rewrites, and with good alternatives like Trakt.tv around, reviving it wasn't worth the effort anymore. I helped users export their data and shut MyTVShows down after almost 9 years online. I still think it was the best tracker out there.",
+          "I wrote a <a href='https://ivogomes.medium.com/mytvshows-is-dead-long-live-mytvshows-18907bbc4a47' target='_blank' rel='noopener noreferrer'>blog post</a> about the whole story."
+        ] }
       ]
     }
   ]

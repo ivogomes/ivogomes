@@ -541,6 +541,7 @@ a:hover { color: var(--accent); }
   line-height: 1.7;
   color: var(--text);
 }
+.pp-section-p + .pp-section-p { margin-top: 1.1em; }
 .pp-section-p--sans {
   font-family: var(--font-sans);
   font-size: 15px;
