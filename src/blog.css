@@ -2,18 +2,18 @@
 .blog-article {
   margin: 56px auto 0;
   max-width: 720px;
-  font-family: var(--font-serif);
-  font-size: 18px;
+  font-family: var(--font-sans);
+  font-size: 17px;
   font-weight: 400;
   line-height: 1.75;
   color: var(--text);
 }
 .blog-article p { margin: 0 0 1.4em; }
 .blog-article h2 {
-  font-family: var(--font-serif);
-  font-size: 28px;
-  font-weight: 400;
-  letter-spacing: -0.015em;
+  font-family: var(--font-sans);
+  font-size: 24px;
+  font-weight: 650;
+  letter-spacing: -0.02em;
   color: var(--ink);
   margin: 2em 0 0.6em;
 }
@@ -99,9 +99,9 @@
   margin: 0 0 10px;
 }
 .blog-comment-text {
-  font-family: var(--font-serif);
-  font-size: 16px;
-  font-weight: 300;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 400;
   line-height: 1.65;
   color: var(--text);
   margin: 0;

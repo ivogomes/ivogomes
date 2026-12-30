@@ -93,7 +93,7 @@ function EditorialDirection({ data, onOpenProject }) {
           >
             <span>Scroll</span>
             <svg width="14" height="18" viewBox="0 0 14 18" fill="none" aria-hidden="true">
-              <path d="M7 1v14M1 10l6 6 6-6" stroke="#FFF8E8" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+              <path d="M7 1v14M1 10l6 6 6-6" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
             </svg>
           </button>
         </div>

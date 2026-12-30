@@ -6,16 +6,17 @@
 */
 
 :root {
-  --cv-bg: #f9f8f6;
-  --cv-sheet-gap: #d9d6d2;
-  --cv-ink: #1c1714;
-  --cv-muted: #5c5650;
-  --cv-accent: #4b4bb8;
-  --cv-pill-neutral: #e8e6e3;
-  --cv-pill-accent: #e6e6fb;
-  --cv-pill-lead: #dff3f3;
-  --cv-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --cv-mono: ui-monospace, "SF Mono", "Roboto Mono", Menlo, Consolas, monospace;
+  /* The tools' look (Fin's --f-* palette in src/tools.css), fixed to light for print */
+  --cv-bg: #FFFFFF;
+  --cv-sheet-gap: #E3E8E6;
+  --cv-ink: #15201C;
+  --cv-muted: #5F6C67;
+  --cv-accent: #1F7A8C;
+  --cv-accent-strong: #165F6E;
+  --cv-pill-neutral: #EBEFEE;
+  --cv-pill-accent: #E2F0F1;
+  --cv-pill-lead: #CDE6E8;
+  --cv-sans: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
   --cv-page-w: 210mm;
   --cv-page-h: 296mm;
 }
@@ -32,7 +33,7 @@ body {
   margin: 0;
   color: var(--cv-ink);
   font-family: var(--cv-sans);
-  font-weight: 300;
+  font-weight: 400;
 }
 
 a { color: var(--cv-accent); text-decoration: none; }
@@ -57,17 +58,39 @@ a:focus-visible,
 }
 
 .cv-fit-status { color: var(--cv-muted); }
-.cv-fit-status[data-state="overflow"] { color: #a12a1a; font-weight: 600; }
+.cv-fit-status[data-state="overflow"] { color: #C0392B; font-weight: 600; }
 
+/* The tools' primary button, with the shimmer */
 .cv-print-btn {
+  position: relative;
+  overflow: hidden;
   font: inherit;
   font-weight: 500;
-  padding: 8px 16px;
+  padding: 8px 14px;
   border: 0;
-  border-radius: 999px;
-  background: var(--cv-ink);
-  color: var(--cv-bg);
+  border-radius: 8px;
+  background: var(--cv-accent);
+  color: #FFFFFF;
+  box-shadow: 0 1px 2px rgb(16 24 20 / 0.12);
   cursor: pointer;
+  transition: background 0.12s ease;
+}
+.cv-print-btn:hover { background: var(--cv-accent-strong); }
+.cv-print-btn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 55%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.14), transparent);
+  transform: skewX(-15deg);
+  transition: left 500ms ease;
+  pointer-events: none;
+}
+.cv-print-btn:hover::after { left: 150%; }
+@media (prefers-reduced-motion: reduce) {
+  .cv-print-btn::after { display: none; }
 }
 
 /* Sheets */
@@ -81,7 +104,7 @@ a:focus-visible,
   display: flex;
   flex-direction: column;
   background: var(--cv-bg);
-  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 1px 2px rgb(16 24 20 / 0.05), 0 2px 8px rgb(16 24 20 / 0.04);
   overflow: hidden;
 }
 
@@ -105,15 +128,15 @@ a:focus-visible,
 .cv-name {
   margin: 0;
   font-size: 3.4em;
-  font-weight: 300;
+  font-weight: 650;
   line-height: 1.05;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.03em;
 }
 
 .cv-headline {
   margin: 0.6em 0 0;
   font-size: 1.3em;
-  font-weight: 300;
+  font-weight: 500;
   color: var(--cv-accent);
 }
 
@@ -149,11 +172,9 @@ a:focus-visible,
 
 .cv-label {
   margin: 0 0 1.2em;
-  font-family: var(--cv-mono);
-  font-size: 0.85em;
-  font-weight: 400;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-size: 1.1em;
+  font-weight: 650;
+  letter-spacing: -0.01em;
   color: var(--cv-accent);
 }
 
@@ -169,8 +190,9 @@ a:focus-visible,
 
 .cv-company {
   margin: 0;
-  font-size: 1.6em;
-  font-weight: 300;
+  font-size: 1.5em;
+  font-weight: 650;
+  letter-spacing: -0.02em;
   line-height: 1.25;
 }
 
@@ -184,8 +206,8 @@ a:focus-visible,
 
 .cv-dates {
   flex-shrink: 0;
-  font-family: var(--cv-mono);
-  font-size: 0.85em;
+  font-size: 0.9em;
+  font-variant-numeric: tabular-nums;
   font-weight: 400;
   color: var(--cv-muted);
   white-space: nowrap;
@@ -226,7 +248,7 @@ a:focus-visible,
   border-radius: 999px;
   background: var(--cv-pill-neutral);
   font-size: 0.9em;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .cv-skill--accent { background: var(--cv-pill-accent); }
