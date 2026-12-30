@@ -27,8 +27,9 @@ const IVO_DATA = {
       role: "UX Working Group · Member",
       summary: "Representing Dashlane in the FIDO Alliance's UX Working Group and helping drive the global user experience strategy for passkeys and passwordless authentication.",
       highlights: [
-        "Collaborating with global tech leaders to establish universal UX/UI standards that make secure, passwordless authentication frictionless and intuitive for consumers and enterprises alike.",
-        "Running usability research and writing design guidelines that reduce reliance on passwords and smooth the transition to passwordless authentication."
+        "The group brings together 128 people from 32 companies, including Apple, Google, Microsoft, Meta, PayPal and 1Password, to establish universal UX/UI standards that make secure, passwordless authentication frictionless and intuitive for consumers and enterprises alike.",
+        "Every year the group runs rounds of usability research with Blink UX, which Dashlane helps underwrite, and turns the results into the <a href='https://www.passkeycentral.org/design-user-journeys' target='_blank' rel='noopener noreferrer'>FIDO Design Guidelines</a> on Passkey Central: principles, required and optional patterns, communications and messaging, accessibility, and Figma kits for teams rolling out passkeys.",
+        "The aim is to reduce reliance on passwords and smooth the transition to passwordless authentication, building on the Alliance's 2023 <a href='https://fidoalliance.org/wp-content/uploads/2023/05/FIDO-Alliance-UX-Guidelines-for-Passkey-Creation-and-Sign-ins.pdf' target='_blank' rel='noopener noreferrer'>UX guidelines for passkey creation and sign-ins</a>."
       ]
     },
     {
@@ -340,7 +341,8 @@ const IVO_DATA = {
         ] }
       ],
       shots: [
-        { label: "Homepage", note: "SAPO.PT · 2015", img: "assets/projects/sapo-homepage-2015.jpg", imgThumb: "assets/projects/sapo-homepage-2015-thumb.jpg" }
+        { label: "Homepage", note: "SAPO.PT · 2015", img: "assets/projects/sapo-homepage-2015.jpg", imgThumb: "assets/projects/sapo-homepage-2015-thumb.jpg" },
+        { label: "Homepage today", note: "SAPO.PT · same structure, new look", img: "assets/projects/sapo-live-home.jpg", imgThumb: "assets/projects/sapo-live-home-thumb.jpg" }
       ]
     },
     {
@@ -355,8 +357,8 @@ const IVO_DATA = {
       tileColor: "#1E4E8C",  // olive-brown
       tileInk: "#E6F0FF",
       initials: "MO",
-      tileImg: "",
-      tileImgThumb: "",
+      tileImg: "assets/projects/meo-live-home.jpg",  // 1600x1000
+      tileImgThumb: "assets/projects/meo-live-home-thumb.jpg",  // 600x375
       sections: [
         { h: "The project", p: [
           "From 2012 to 2015 I was responsible for the overall user experience of <a href='https://www.meo.pt'>MEO's website</a>. MEO was the main 3P (TV, Internet, Voice/Mobile) player in Portugal, so the site had to explain and sell a wide range of products and plans to a very broad audience.",
@@ -365,6 +367,10 @@ const IVO_DATA = {
         { h: "What I did", p: [
           "Specifications for both websites, sketches, wireframes, user testing and card sorting. It was also part of a bigger effort to bring UX practice into the wider Portugal Telecom group, from B2C to enterprise."
         ] }
+      ],
+      shots: [
+        { label: "MEO.PT", note: "today · packages · mobile · TV", img: "assets/projects/meo-live-home.jpg", imgThumb: "assets/projects/meo-live-home-thumb.jpg" },
+        { label: "MEO Empresas", note: "today · same structure, for business", img: "assets/projects/meo-empresas-live-home.jpg", imgThumb: "assets/projects/meo-empresas-live-home-thumb.jpg" }
       ]
     },
     {
@@ -403,8 +409,8 @@ const IVO_DATA = {
       tileColor: "#D4B026",  // mustard-brown
       tileInk: "#2A200A",
       initials: "UX",
-      tileImg: "assets/projects/sapo-ux-2019.jpg",  // 1600x1000
-      tileImgThumb: "assets/projects/sapo-ux-2019-thumb.jpg",  // 600x375
+      tileImg: "assets/projects/sapo-ux-live-home.jpg",  // 1600x1000
+      tileImgThumb: "assets/projects/sapo-ux-live-home-thumb.jpg",  // 600x375
       sections: [
         { h: "Why", p: [
           "The <a href='https://ux.sapo.pt'>SAPO UX website</a> was created to help designers and developers build more usable and accessible websites and applications. I wrote the first draft in 2009, and the guidelines were used internally at SAPO from then on.",
@@ -415,7 +421,10 @@ const IVO_DATA = {
         ] }
       ],
       shots: [
-        { label: "Guidelines", note: "ux.sapo.pt · usability · a11y · SEO", img: "assets/projects/sapo-ux-2019.jpg", imgThumb: "assets/projects/sapo-ux-2019-thumb.jpg" },
+        { label: "Guidelines", note: "ux.sapo.pt · usability · a11y · SEO", img: "assets/projects/sapo-ux-live-home.jpg", imgThumb: "assets/projects/sapo-ux-live-home-thumb.jpg" },
+        { label: "Usability", note: "websites · mobile apps · TV apps", img: "assets/projects/sapo-ux-live-usability.jpg", imgThumb: "assets/projects/sapo-ux-live-usability-thumb.jpg" },
+        { label: "Rules", note: "usability for websites · introduction", img: "assets/projects/sapo-ux-live-rules.jpg", imgThumb: "assets/projects/sapo-ux-live-rules-thumb.jpg" },
+        { label: "Checklist", note: "28 checkpoints · scored as you go", img: "assets/projects/sapo-ux-live-checklist.jpg", imgThumb: "assets/projects/sapo-ux-live-checklist-thumb.jpg" },
         { label: "UX SAPO blog", note: "MEO Kanal design process · 2012", img: "assets/projects/sapo-ux-2014.jpg", imgThumb: "assets/projects/sapo-ux-2014-thumb.jpg" }
       ]
     },

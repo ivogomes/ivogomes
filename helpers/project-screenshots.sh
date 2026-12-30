@@ -32,7 +32,6 @@ SHOTS=(
   "mytvshows|mytvshows-episodes|$MYTVSHOWS/season_loggedin_following.html|5000"
   "sapo|sapo-homepage-2015|$WB/20150302000438if_/http://www.sapo.pt:80/|20000"
   "sapoux|sapo-ux-2014|$WB/20140712062113if_/http://ux.sapo.pt/|20000"
-  "sapoux|sapo-ux-2019|$WB/2019if_/https://ux.sapo.pt/|20000"
   "grafly|grafly-hero|$WB/20171021023453if_/https://graf.ly/|25000"
 )
 
