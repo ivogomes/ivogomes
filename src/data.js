@@ -137,22 +137,22 @@ const IVO_DATA = {
       year: "2023 — Present",
       role: "Director of Product Design",
       tag: "AI · Design process",
-      blurb: "Experimenting with different ways to bring AI into the design process — from faster discovery to designing directly in code.",
+      blurb: "How Product & Design works now: AI across discovery and prototyping, designs built in code, and Figma kept for the craft.",
       tileColor: "#1F7A8C",  // teal
       tileInk: "#E6F7FA",
       initials: "AI",
       tileImg: "assets/projects/dashlane-ai.svg",  // abstract, 1600x1000
       tileImgThumb: "assets/projects/dashlane-ai.svg",
       sections: [
-        { h: "Context", p: "I'm spearheading the AI transformation across Dashlane's Product & Design organization. The goal isn't to add AI for its own sake, but to understand where it genuinely changes how we work — and where it doesn't." },
-        { h: "Approach", p: "We experimented with several ways of including AI in the design process, instead of betting on a single tool or workflow up front. Designers tried different setups on real work, and we compared what held up in practice." },
-        { h: "Discovery", p: "This is where AI has already proven to be an excellent help. It supports the planning of research and, above all, the aggregation and digestion of results — turning a pile of notes, transcripts and feedback into something we can act on, much faster than before." },
-        { h: "Designing in code", p: "Some of our designers are already \"designing\" directly in code, skipping Figma altogether. It's a big shift in how a design gets made, and it taught us a lot about what designers need from their tools." },
-        { h: "What's working best", p: "For now, the most successful option is a hybrid. We use AI to clone the product repository into a local copy, with branches, that designers can work on freely. Alongside it, we still do some parts in Figma — for visual alignment and consistency — and use them as a reference for what we want the prototype to look like. The same shift is changing our Design System, which we're adapting to be used by AI agents alongside humans." },
+        { h: "Context", p: "I'm leading the AI transformation across Dashlane's Product & Design organization. We're past the experimenting stage: this is how the team works every day. The goal was never to add AI for its own sake, but to change how we work where it makes a real difference." },
+        { h: "How we got here", p: "We didn't bet on a single tool or workflow up front. Designers tried several setups on real work, we compared what held up in practice, and what stuck became the way the team designs, tests and ships." },
+        { h: "Discovery", p: "AI supports the planning of research and, above all, the aggregation and digestion of results. It turns a pile of notes, transcripts and feedback into something we can act on, in a fraction of the time it used to take." },
+        { h: "Designing in code", p: "Designers work directly in code. AI clones the product repository into a local copy, with branches, that designers can change freely. The prototype is built on the real product and the real Design System components, so what we test is close to what we ship. The Design System itself has been adapted to be used by AI agents alongside humans." },
+        { h: "Figma for the craft", p: "We kept Figma, on purpose. It's where we fine-tune: visual details, alignment and consistency. Comparing what the code produced with what we intended tells us how to improve our prompts, and it raises the quality of the final result. It also keeps designers hands-on with the craft at every stage of the design process, instead of only reviewing what AI generates." },
         { h: "Testing with users", p: "Prototypes built this way are much faster to put in front of users. We test with both real and synthetic users, but we still prefer the real ones." },
-        { h: "Where humans stay in the loop", p: "AI speeds up synthesis and prototyping, but judgment stays with people. We validate with real users, designers review what AI produces before it becomes code, and every change keeps a design owner." },
-        { h: "Shipping faster", p: "The results of the last few months show we can build new features and improve the UX — including paying down UX debt — extremely fast. Improvements that had been sitting in the drawer since 2023 are finally being implemented in a matter of weeks, especially the ones that only involve the front-end." },
-        { h: "Skills for everyone", p: "I also led the creation and distribution of AI skills across the whole product area, not just design. We built a shared repository of skills for several disciplines — product, research, design, marketing, and CX — and a collaboration system so anyone can create new skills and share them with the rest of the team." }
+        { h: "Where humans stay in the loop", p: "AI speeds up synthesis and prototyping, but judgment stays with people. We validate with real users, designers review and refine what AI produces before it becomes code, and every change keeps a design owner." },
+        { h: "Shipping faster", p: "We now build new features and improve the UX, including paying down UX debt, extremely fast. Improvements that had been sitting in the drawer since 2023 ship in a matter of weeks, especially the ones that only involve the front-end." },
+        { h: "Skills for everyone", p: "I also led the creation and distribution of AI skills across the whole product area, not just design. We built a shared repository of skills for product, research, design, marketing and CX, and a collaboration system so anyone can create new skills and share them with the rest of the team." }
       ]
     },
     {
