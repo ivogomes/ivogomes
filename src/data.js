@@ -191,8 +191,8 @@ const IVO_DATA = {
       tileColor: "#C8361A",  // rust
       tileInk: "#FFF4E2",
       initials: "AX",
-      tileImg: "assets/projects/talkdesk-ax.webp",  // 1600x1000
-      tileImgThumb: "assets/projects/talkdesk-ax-thumb.webp",  // 600x375
+      tileImg: "assets/projects/talkdesk-ax-call.jpg",  // 1600x1000
+      tileImgThumb: "assets/projects/talkdesk-ax-call-thumb.jpg",  // 600x375
       sections: [
         { h: "The product", p: [
           "I was the lead product designer for the new agent experience at Talkdesk, starting with the voice channel. This is the web/desktop app contact-center agents use every day to make and receive calls, manage contacts, listen to voicemails and check their activity. The focus was always the productivity and well-being of the agents using it, often for an entire shift.",
@@ -209,9 +209,10 @@ const IVO_DATA = {
         ] }
       ],
       shots: [
-        { label: "Call in progress", note: "voice channel", img: "assets/projects/talkdesk-ax.webp", imgThumb: "assets/projects/talkdesk-ax-thumb.webp" },
-        { label: "Conversations", note: "idle · between calls", img: "assets/projects/talkdesk-ax-idle.webp", imgThumb: "assets/projects/talkdesk-ax-idle-thumb.webp" },
-        { label: "Activity details", note: "supervisor view", img: "assets/projects/talkdesk-ax-activity.webp", imgThumb: "assets/projects/talkdesk-ax-activity-thumb.webp" }
+        { label: "Call in progress", note: "voice · conversations · customer details", img: "assets/projects/talkdesk-ax-call.jpg", imgThumb: "assets/projects/talkdesk-ax-call-thumb.jpg" },
+        { label: "Digital channels", note: "SMS · chat · email · WhatsApp", img: "assets/projects/talkdesk-ax-channels.jpg", imgThumb: "assets/projects/talkdesk-ax-channels-thumb.jpg" },
+        { label: "AI answers", note: "today · built on the same framework", img: "assets/projects/talkdesk-ax-ai-answer.jpg", imgThumb: "assets/projects/talkdesk-ax-ai-answer-thumb.jpg" },
+        { label: "Copilot", note: "today · summary · knowledge base", img: "assets/projects/talkdesk-ax-copilot.jpg", imgThumb: "assets/projects/talkdesk-ax-copilot-thumb.jpg" }
       ]
     },
     {
@@ -238,6 +239,7 @@ const IVO_DATA = {
         ] },
         { h: "Handing it over", p: [
           "By the time I left the company, there was a dedicated team of developers and designers working on the design system, but about 80% of the Figma components were still using my original assets.",
+          "It has kept growing since. The <a href='https://designsystem.talkdesk.com/51aaf6147' target='_blank' rel='noopener noreferrer'>Cobalt documentation</a> now covers more than 40 components, design tokens for colour, typography, spacing, shadows, borders and opacity, layout rules including right-to-left support, and patterns like bulk actions, filtering, forms, errors and empty states. It also has content guidelines on voice and tone, word choice and localization, and a section on accessibility.",
           "I wrote a <a href='https://medium.com/talkdesk-design/building-our-design-system-533b29102cd2' target='_blank' rel='noopener noreferrer'>blog post</a> about how we built it in 2020. It covers the decisions, the gotchas and the team shape."
         ] }
       ],
@@ -288,20 +290,29 @@ const IVO_DATA = {
       tileColor: "#E28A2B",  // camel
       tileInk: "#2A1A08",
       initials: "Gr",
-      tileImg: "",
-      tileImgThumb: "",
+      tileImg: "assets/projects/grafly-hero.jpg",  // 1600x1000
+      tileImgThumb: "assets/projects/grafly-hero-thumb.jpg",  // 600x375
       sections: [
         { h: "Why", p: [
           "Newsroom tools are hard to use and inefficient. Journalists have to wrestle complicated content-management systems when they should be focused on creating great content.",
           "At Bright Pixel, a Lisbon-based innovation studio, I led a team of 5 on media projects with Público and the Google Digital News Initiative, building content creation tools alongside journalists and editors. Graf.ly was the project we spun out of that work."
         ] },
         { h: "What we built", p: [
-          "Graf.ly provided a simple workflow and an immersive writing experience. Under the hood it was a Content API that could publish anywhere: web, mobile and print.",
+          "Graf.ly was made in collaboration with journalists, and the pitch was simple: power to the newsroom. It gave them a simple workflow and an immersive writing experience. Under the hood it was a Content API that could publish anywhere: web, mobile and print.",
+          "Writing happened in a distraction-free editor that also worked offline, so a poor connection never cost anyone their work; it synced the next time they were online. Journalists and editors could write a story together, with real-time discussion inside the article through an internal messaging system, and every version was kept, so anyone could see who changed what and go back to a previous version with a click.",
+          "Newsrooms could shape the tool to their content with custom post types: drag and drop the elements each type needs, from headline, lead text and byline to polls, ratings, event dates or social embeds. Content from news agencies could be ingested and published directly.",
+          "And instead of relying only on visits and pageviews, Graf.ly showed how each piece was actually read. Reading heatmaps showed whether people really read an article, a timeline of events gave a 360° view of each story, and A/B testing told editors which headline worked best.",
           "I was responsible for the entire product: specs, features, UX, design and most of the HTML/CSS. And I also played the CEO role, leading the team and pitching to investors and clients."
         ] },
         { h: "How it ended", p: [
           "We won Road2WebSummit, were incubated at the Lisbon Challenge, and exhibited at Web Summit as an Alpha start-up. In the end we didn't move forward because of a conflict of interests between our first customer (Público) and our main investor (Sonae)."
         ] }
+      ],
+      shots: [
+        { label: "Writing", note: "distraction-free editor · works offline", img: "assets/projects/grafly-ex-writing.jpg", imgThumb: "assets/projects/grafly-ex-writing-thumb.jpg" },
+        { label: "Collaboration", note: "comments · internal messaging", img: "assets/projects/grafly-ex-collab.jpg", imgThumb: "assets/projects/grafly-ex-collab-thumb.jpg" },
+        { label: "KPIs", note: "reading heatmaps", img: "assets/projects/grafly-ex-kpis.jpg", imgThumb: "assets/projects/grafly-ex-kpis-thumb.jpg" },
+        { label: "Post types", note: "drag-and-drop elements", img: "assets/projects/grafly-ex-post-types.jpg", imgThumb: "assets/projects/grafly-ex-post-types-thumb.jpg" }
       ]
     },
     {
@@ -316,8 +327,8 @@ const IVO_DATA = {
       tileColor: "#6A4AA8",  // tan
       tileInk: "#F6ECFF",
       initials: "PT",
-      tileImg: "",
-      tileImgThumb: "",
+      tileImg: "assets/projects/sapo-homepage-2015.jpg",  // 1600x1000
+      tileImgThumb: "assets/projects/sapo-homepage-2015-thumb.jpg",  // 600x375
       sections: [
         { h: "Scope", p: [
           "<a href='https://www.sapo.pt'>SAPO.PT</a> was what we used to call the Portuguese Yahoo! At the time, it was the most visited webpage in Portugal. I was responsible for the usability, accessibility and overall user experience of the homepage from 2009 to 2015, first as a UX Designer and then as Head of UX & QA, leading the team I built there.",
@@ -327,6 +338,9 @@ const IVO_DATA = {
           "I worked across most SAPO sub-products: SAPO Desporto (sports), SAPO Jornais (a news aggregator that is still one of the most visited sites in Portugal), SAPO Biz (an e-commerce backoffice), and SAPO Mag / SAPO Lifestyle (magazine-style content aimed at younger audiences).",
           "As part of Portugal Telecom, we also worked on MEO products: MEO Interativo (the IPTV apps marketplace, and one of the first TV UI projects I worked on, before SmartTVs were a thing), MEO Kanal (a platform for MEO clients to create and broadcast their own TV channel), and MEO Music (a Spotify alternative for Portugal before Spotify launched here)."
         ] }
+      ],
+      shots: [
+        { label: "Homepage", note: "SAPO.PT · 2015", img: "assets/projects/sapo-homepage-2015.jpg", imgThumb: "assets/projects/sapo-homepage-2015-thumb.jpg" }
       ]
     },
     {
@@ -389,8 +403,8 @@ const IVO_DATA = {
       tileColor: "#D4B026",  // mustard-brown
       tileInk: "#2A200A",
       initials: "UX",
-      tileImg: "",
-      tileImgThumb: "",
+      tileImg: "assets/projects/sapo-ux-2019.jpg",  // 1600x1000
+      tileImgThumb: "assets/projects/sapo-ux-2019-thumb.jpg",  // 600x375
       sections: [
         { h: "Why", p: [
           "The <a href='https://ux.sapo.pt'>SAPO UX website</a> was created to help designers and developers build more usable and accessible websites and applications. I wrote the first draft in 2009, and the guidelines were used internally at SAPO from then on.",
@@ -399,6 +413,10 @@ const IVO_DATA = {
         { h: "Impact", p: [
           "I later found out they are being used as a source for the <a href='https://ama.gov.pt'>Portuguese Government Administrative Modernization Agency's</a> usability guidelines for all public-administration websites. So, the plan is still working."
         ] }
+      ],
+      shots: [
+        { label: "Guidelines", note: "ux.sapo.pt · usability · a11y · SEO", img: "assets/projects/sapo-ux-2019.jpg", imgThumb: "assets/projects/sapo-ux-2019-thumb.jpg" },
+        { label: "UX SAPO blog", note: "MEO Kanal design process · 2012", img: "assets/projects/sapo-ux-2014.jpg", imgThumb: "assets/projects/sapo-ux-2014-thumb.jpg" }
       ]
     },
     {
@@ -413,8 +431,8 @@ const IVO_DATA = {
       tileColor: "#385AA8",  // mocha
       tileInk: "#E6ECFF",
       initials: "TV",
-      tileImg: "",
-      tileImgThumb: "",
+      tileImg: "assets/projects/mytvshows-shows.jpg",  // 1600x1000
+      tileImgThumb: "assets/projects/mytvshows-shows-thumb.jpg",  // 600x375
       sections: [
         { h: "What", p: [
           "In 2007 I was following House, Lost, Heroes, Prison Break, Grey's Anatomy and a few more at the same time, and keeping track of which episodes I'd watched was a pain. The only alternative I found was a spreadsheet, so I built my own tool. I knew HTML and CSS, but very little back-end beyond WordPress templates, so it was also my way to learn PHP and MySQL, with Google as my tutor.",
@@ -430,6 +448,12 @@ const IVO_DATA = {
           "After three failed rewrites, and with good alternatives like Trakt.tv around, reviving it wasn't worth the effort anymore. I helped users export their data and shut MyTVShows down after almost 9 years online. I still think it was the best tracker out there.",
           "I wrote a <a href='https://ivogomes.medium.com/mytvshows-is-dead-long-live-mytvshows-18907bbc4a47' target='_blank' rel='noopener noreferrer'>blog post</a> about the whole story."
         ] }
+      ],
+      shots: [
+        { label: "Unseen episodes", note: "MyTVShows 2 · what to watch next", img: "assets/projects/mytvshows-unseen.jpg", imgThumb: "assets/projects/mytvshows-unseen-thumb.jpg" },
+        { label: "All shows", note: "browse · follow", img: "assets/projects/mytvshows-shows.jpg", imgThumb: "assets/projects/mytvshows-shows-thumb.jpg" },
+        { label: "Show page", note: "seasons · rating · info", img: "assets/projects/mytvshows-show.jpg", imgThumb: "assets/projects/mytvshows-show-thumb.jpg" },
+        { label: "Episodes", note: "watch state · details", img: "assets/projects/mytvshows-episodes.jpg", imgThumb: "assets/projects/mytvshows-episodes-thumb.jpg" }
       ]
     }
   ]
